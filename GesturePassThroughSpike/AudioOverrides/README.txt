@@ -1,0 +1,14 @@
+Optional WAV cue overrides go in this folder.
+
+Use these names:
+single_finger_flick_up.wav
+single_finger_flick_down.wav
+single_finger_flick_left.wav
+single_finger_flick_right.wav
+bottom_right_outward_drag.wav
+two_finger_swipe_inward.wav
+two_finger_swipe_outward.wav
+two_finger_tap.wav
+three_finger_tap.wav
+corner_hold_second_finger_flick.wav
+unclassified_touch.wav
